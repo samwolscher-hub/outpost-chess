@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Outpost chess trainer</title>
+<meta name="claude:search" content="A chess learning app powered by Stockfish 19 running in the browser. Play against opponents from 400 to full strength with a coach that explains mistakes, solve rated tactics puzzles, take interactive lessons, drill openings, and review games with an evaluation graph. Teal chessboard beside a white coaching panel. Also: chess tutor, puzzle trainer, analysis board, like Lichess or Chess.com.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e4650" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#0a2a31" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Outpost"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-180.png">
+<link rel="stylesheet" href="vendor/chessground.css"><link rel="stylesheet" href="vendor/pieces.css"><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header id="top"><a class="brand" href="#today"><i class="pc n cw"></i>Outpost</a>
+<nav id="nav" aria-label="Main"></nav>
+<div class="side"><a id="streak" href="#progress">Progress</a><claude-people></claude-people><claude-comment></claude-comment><claude-share></claude-share></div></header>
+<main id="main">
+<section id="stage" aria-label="Chessboard">
+  <div class="who" id="who-top"></div>
+  <div class="wrap"><div id="eval" class="off" role="img"><i></i><span></span></div><div class="sq"><div id="board"></div><div id="promo" role="dialog" aria-label="Choose promotion piece" hidden></div></div></div>
+  <div class="who" id="who-bot"></div>
+  <form id="typed" autocomplete="off"><label for="san">Type a move</label><input id="san" placeholder="Nf3" spellcheck="false" autocapitalize="off"><button>Play</button></form>
+</section>
+<section id="side"><div id="panel"><h1>Loading your trainer</h1></div>
+  <section id="ask" hidden><h2>Ask Claude about this position</h2><div id="chat" aria-live="polite"></div>
+  <form id="askform"><input id="q" aria-label="Your question" placeholder="Why is this move good?" maxlength="400"><button class="main">Ask</button></form><p class="fine">Claude checks its answers with Stockfish. It can still be wrong.</p></section>
+</section></main>
+<p id="live" class="sr" aria-live="polite"></p>
+<footer><span id="engine"></span><span id="sync"></span><span id="offline"></span><details><summary>Credits and licence</summary><p>Runs <a href="https://github.com/official-stockfish/Stockfish">Stockfish 19</a> through <a href="https://github.com/nmrugg/stockfish.js">Stockfish.js</a> (lite network, one thread). Board and pieces from <a href="https://github.com/lichess-org/chessground">Chessground</a>, pieces by Colin M.L. Burnett. Rules by <a href="https://github.com/jhlywa/chess.js">chess.js</a>. Opening names from <a href="https://github.com/lichess-org/chess-openings">lichess-org/chess-openings</a>. <span id="pzcredit">Puzzles from the <a href="https://database.lichess.org/#puzzles">Lichess puzzle database</a> (CC0).</span> The whole app is free software under the <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL v3</a>.</p></details></footer>
+<script type="module" src="js/app.js"></script>
+</body></html>

@@ -1,0 +1,16 @@
+{
+  "name": "Outpost chess trainer",
+  "short_name": "Outpost",
+  "description": "Learn chess with Stockfish 19: play, puzzles, lessons, openings and game review. Works offline.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e4650",
+  "theme_color": "#0e4650",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
